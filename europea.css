@@ -1,1 +1,4 @@
-/* Prompt suggestions visible again on 25 Nov 2026, measuring for two weeks. */
+/* Mobile only: keep the first prompt suggestion, hide the others. Desktop unchanged. */
+@media (max-width: 640px) {
+  .ww-dock .ww-suggestions-row .ww-suggestion:nth-child(n+2) { display: none !important; }
+}
